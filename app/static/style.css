@@ -4,9 +4,10 @@
   --border: #2a2e38;
   --text: #e6e8ec;
   --muted: #8a8f9c;
-  --accent: #4f8cff;
+  --accent: #de7230;
+  --on-accent: #fff;
   --green: #3ecf8e;
-  --red: #ef5b5b;
+  --red: #f0506e;
   --yellow: #e0b341;
 }
 
@@ -114,25 +115,25 @@ form input, form select, form textarea, td input {
 }
 button, .btn {
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   border: 1px solid transparent;
   border-radius: 6px;
   padding: 8px 16px;
   font-size: 0.9rem;
   cursor: pointer;
 }
-a.btn, summary.btn { display: inline-block; text-decoration: none; color: #fff; line-height: 1.2; }
+a.btn, summary.btn { display: inline-block; text-decoration: none; color: var(--on-accent); line-height: 1.2; }
 a.btn.secondary, a.btn.ghost, a.btn.danger { color: var(--text); }
 a.btn.danger { color: var(--red); }
 a.btn:hover { text-decoration: none; }
 summary.btn { list-style: none; }
 summary.btn::-webkit-details-marker { display: none; }
-button.secondary, .btn.secondary { background: #2a2e38; }
+button.secondary, .btn.secondary { background: #2a2e38; color: var(--text); }
 button.ghost, .btn.ghost { background: transparent; border-color: var(--border); color: var(--text); }
 button.ghost:hover, .btn.ghost:hover { background: rgba(255, 255, 255, 0.04); }
 /* Destructive buttons are outlined so a table of Delete buttons does not shout; the red fills in on hover */
-button.danger, .btn.danger { background: transparent; border-color: rgba(239, 91, 91, 0.45); color: var(--red); }
-button.danger:hover, .btn.danger:hover { background: rgba(239, 91, 91, 0.12); opacity: 1; }
+button.danger, .btn.danger { background: transparent; border-color: rgba(240, 80, 110, 0.45); color: var(--red); }
+button.danger:hover, .btn.danger:hover { background: rgba(240, 80, 110, 0.12); opacity: 1; }
 button.sm, .btn.sm { padding: 4px 10px; font-size: 0.8rem; }
 button, .btn { transition: opacity 0.15s ease, transform 0.15s ease; }
 button:hover, .btn:hover { opacity: 0.9; }
@@ -144,7 +145,7 @@ button:disabled:hover, .btn:disabled:hover { opacity: 1; }
 .ok { color: var(--green); }
 /* A message paragraph straight under <main> is a flash message: show it as a banner */
 .container > p.error, .container > p.ok { padding: 10px 14px; border-radius: 8px; margin: 0 0 16px; font-size: 0.9rem; }
-.container > p.error { background: rgba(239, 91, 91, 0.08); border: 1px solid rgba(239, 91, 91, 0.35); }
+.container > p.error { background: rgba(240, 80, 110, 0.08); border: 1px solid rgba(240, 80, 110, 0.35); }
 .container > p.ok { background: rgba(62, 207, 142, 0.1); border: 1px solid rgba(62, 207, 142, 0.3); }
 .muted { color: var(--muted); }
 
@@ -194,7 +195,7 @@ td input.narrow { max-width: 6.5rem; }
   font-weight: 600;
 }
 .badge.success { background: rgba(62, 207, 142, 0.15); color: var(--green); }
-.badge.failed { background: rgba(239, 91, 91, 0.15); color: var(--red); }
+.badge.failed { background: rgba(240, 80, 110, 0.15); color: var(--red); }
 .badge.pending { background: rgba(224, 179, 65, 0.15); color: var(--yellow); }
 .badge.cancelled { background: rgba(255, 255, 255, 0.08); color: var(--muted); }
 
@@ -216,7 +217,7 @@ td.actions-cell .actions { flex-wrap: nowrap; justify-content: flex-end; }
 .logs { overflow-x: auto; }
 .logline { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.8rem; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; padding: 1px 0; }
 .logline .t { color: var(--muted); }
-.logline .h { color: var(--accent); }
+.logline .h { color: #4f8cff; }
 mark { background: rgba(224, 179, 65, 0.35); color: inherit; border-radius: 2px; padding: 0 1px; }
 
 /* Top patterns: one block per pattern */
@@ -271,7 +272,7 @@ mark { background: rgba(224, 179, 65, 0.35); color: inherit; border-radius: 2px;
     background: #2a2e38; color: var(--text); border-radius: 6px; font-size: 0.85rem; cursor: pointer;
   }
   .nav-toggle:focus-visible + .menu-btn { outline: 2px solid var(--accent); }
-  .nav-toggle:checked + .menu-btn { background: var(--accent); color: #fff; }
+  .nav-toggle:checked + .menu-btn { background: var(--accent); color: var(--on-accent); }
   .topbar nav, .topbar .spacer, .topbar .usermenu { display: none; }
   .nav-toggle:checked ~ nav { display: flex; order: 3; flex: 1 0 100%; flex-direction: column; flex-wrap: nowrap; gap: 0; margin-top: 8px; }
   .topbar nav a { padding: 12px 2px; border-top: 1px solid var(--border); border-bottom: 0; margin: 0; font-size: 1rem; color: var(--text); }

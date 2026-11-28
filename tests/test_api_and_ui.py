@@ -372,9 +372,9 @@ def test_viewer_tells_a_normal_limit_from_a_real_cut():
 
 def test_the_page_has_an_icon():
     for html in (TestClient(app).get("/login").text, admin.get("/logs").text):
-        assert '<link rel="icon" href="/static/favicon-2.png?v=' in html
+        assert '<link rel="icon" href="/static/favicon-3.png?v=' in html
         assert '<link rel="apple-touch-icon" href="/static/apple-touch-icon.png?v=' in html
-    for path in ("/static/favicon-2.png", "/static/logo.png", "/favicon.ico", "/apple-touch-icon.png", "/apple-touch-icon-precomposed.png"):
+    for path in ("/static/favicon-3.png", "/static/logo.png", "/favicon.ico", "/apple-touch-icon.png", "/apple-touch-icon-precomposed.png"):
         r = TestClient(app).get(path)
         assert r.status_code == 200 and r.headers["content-type"] == "image/png" and r.content[:4] == b"\x89PNG", f"{path} is served without a login"
 

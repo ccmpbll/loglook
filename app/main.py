@@ -48,7 +48,7 @@ def healthz():
 # Browsers ask for these root paths whatever the page links (Safari does after its icon cache is cleared).
 @app.get("/favicon.ico", include_in_schema=False)
 def favicon():
-    return FileResponse("app/static/favicon-2.png", media_type="image/png")
+    return FileResponse("app/static/favicon-3.png", media_type="image/png")
 
 
 @app.get("/apple-touch-icon.png", include_in_schema=False)

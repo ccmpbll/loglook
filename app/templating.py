@@ -20,7 +20,7 @@ templates.env.globals["sources_attention"] = sources.attention
 # Cache-busting token for the static files: a content hash, so a browser picks up a changed stylesheet
 # after a deploy (APP_VERSION is "dev" on a local run, and mtimes do not survive a Docker COPY).
 _hash = hashlib.sha256()
-for _name in ("style.css", "local-time.js", "menu.js", "favicon-2.png", "apple-touch-icon.png", "logo.png"):
+for _name in ("style.css", "local-time.js", "menu.js", "favicon-3.png", "apple-touch-icon.png", "logo.png"):
     _hash.update((static_dir / _name).read_bytes())
 templates.env.globals["STATIC_VERSION"] = _hash.hexdigest()[:10]
 
